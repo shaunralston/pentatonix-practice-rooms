@@ -1,0 +1,4 @@
+lxml>=5,<7
+numpy>=1.26,<3
+scipy>=1.12,<2
+verovio==6.4.1

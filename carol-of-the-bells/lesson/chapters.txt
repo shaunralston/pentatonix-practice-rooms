@@ -1,0 +1,36 @@
+;FFMETADATA1
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=4000
+title=Carol of the Bells
+[CHAPTER]
+TIMEBASE=1/1000
+START=4000
+END=14500
+title=Hear the live opening
+[CHAPTER]
+TIMEBASE=1/1000
+START=14500
+END=29500
+title=A · Two against three
+[CHAPTER]
+TIMEBASE=1/1000
+START=29500
+END=44500
+title=B · Parallel tenths
+[CHAPTER]
+TIMEBASE=1/1000
+START=44500
+END=60000
+title=C · Close thirds
+[CHAPTER]
+TIMEBASE=1/1000
+START=60000
+END=70700
+title=Follow the bell figure
+[CHAPTER]
+TIMEBASE=1/1000
+START=70700
+END=76000
+title=Switch parts

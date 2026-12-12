@@ -1,0 +1,331 @@
+:root {
+  --ink: #09242b;
+  --gold: #ffda93;
+  --aqua: #91e5d2;
+  --paper: #fffcf3;
+  color-scheme: dark
+}
+
+* {
+  box-sizing: border-box
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 8% 0, #143e44, #061e27 81%);
+  min-height: 100vh;
+  font: 16px/1.4 system-ui, sans-serif;
+  color: var(--paper)
+}
+
+main {
+  max-width: 1150px;
+  margin: auto;
+  padding: 28px 34px 24px
+}
+
+header,
+.row,
+nav,
+.buttons,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px
+}
+
+header {
+  align-items: flex-end
+}
+
+h1 {
+  font: normal clamp(44px, 5vw, 64px)/1.12 Georgia, serif;
+  margin: 6px 0 12px;
+  letter-spacing: -1.6px
+}
+
+small {
+  font: 700 12px system-ui;
+  letter-spacing: 2.6px;
+  color: var(--gold)
+}
+
+header aside {
+  text-align: right;
+  margin-bottom: 17px;
+  line-height: 1.7;
+  color: #c3d9d8
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid #557076;
+  color: inherit;
+  padding: 10px 16px;
+  background: transparent;
+  border-radius: 7px
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px
+}
+
+button:disabled {
+  cursor: default;
+  opacity: .36
+}
+
+button:not(:disabled):hover {
+  border-color: #fef8e8
+}
+
+nav {
+  margin: 12px 0 17px;
+  gap: 18px
+}
+
+nav button {
+  flex: 1;
+  text-align: left;
+  border: 0;
+  border-bottom: 2px solid #517073;
+  border-radius: 0;
+  padding: 8px 2px 11px;
+  color: #c6d8d8;
+  letter-spacing: .15px
+}
+
+nav button[aria-pressed=true] {
+  color: var(--gold);
+  border-color: var(--gold)
+}
+
+nav b {
+  color: var(--aqua);
+  margin-right: 14px
+}
+
+p {
+  margin: 0 0 20px;
+  color: #deeae9
+}
+
+.score {
+  background: var(--paper);
+  border-radius: 10px;
+  overflow-x: auto
+}
+
+.page {
+  display: flex;
+  align-items: stretch;
+  min-width: 675px;
+  padding: 14px 16px 14px 0
+}
+
+svg {
+  width: 100%;
+  display: block;
+  aspect-ratio: 23200/8800
+}
+
+.music {
+  flex: 1;
+  min-width: 0
+}
+
+.parts {
+  width: 12%;
+  padding: 1.21% 0 .9% 1.2%;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  color: var(--ink)
+}
+
+.parts button {
+  letter-spacing: .2px;
+  flex: 1;
+  text-align: left;
+  font-size: clamp(14px, 1.25vw, 16px);
+  border: 0;
+  padding: 1px 4px 1px 9px;
+  line-height: 1.3;
+  color: #304953;
+  position: relative
+}
+
+.parts button[aria-pressed=true] {
+  color: #083c39;
+  background: #c6efe7
+}
+
+.parts button:not(:disabled):hover {
+  background: #fae7be
+}
+
+.parts button:focus-visible {
+  outline-color: #217873;
+  outline-offset: -2px
+}
+
+.parts button:disabled {
+  opacity: .6
+}
+
+g.staff.dim {
+  opacity: .23
+}
+
+.ring {
+  display: none
+}
+
+g.played .ring {
+  display: block
+}
+
+.played .notehead {
+  fill: #1b3947
+}
+
+.row {
+  margin: 16px 0
+}
+
+.row input {
+  flex: 1;
+  min-width: 90px;
+  accent-color: var(--gold);
+  cursor: pointer
+}
+
+.buttons {
+  gap: 9px;
+  flex-wrap: wrap;
+  justify-content: flex-start
+}
+
+#play {
+  background: var(--gold);
+  color: var(--ink);
+  border-color: var(--gold);
+  min-width: 109px
+}
+
+.buttons button[aria-pressed=true] {
+  color: var(--aqua);
+  border-color: var(--aqua)
+}
+
+output {
+  font-feature-settings: "tnum";
+  color: var(--gold);
+  min-width: 135px;
+  text-align: right
+}
+
+.help {
+  font-size: 14px;
+  color: #b6cecc;
+  margin-top: 13px
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 4px
+}
+
+footer {
+  border-top: 1px solid #47646a;
+  padding-top: 13px;
+  font-size: 13px;
+  color: #b5ccca
+}
+
+footer div {
+  max-width: 760px
+}
+
+@media(max-width:800px) {
+  main {
+    padding: 20px 16px
+  }
+
+  header {
+    align-items: start;
+    flex-direction: column;
+    gap: 0
+  }
+
+  header aside {
+    margin: 0;
+    text-align: left
+  }
+
+  header aside {
+    font-size: 14px
+  }
+
+  header aside br {
+    display: block
+  }
+
+  nav {
+    align-items: stretch;
+    gap: 8px
+  }
+
+  nav button {
+    font-size: 14px
+  }
+
+  nav b {
+    display: block
+  }
+
+  footer,
+  .row {
+    flex-wrap: wrap
+  }
+
+  .buttons button {
+    font-size: 14px;
+    padding: 10px
+  }
+
+  .score .page {
+    width: max(100%, 690px)
+  }
+
+  .parts {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background: var(--paper);
+    border-right: 1px solid #cad4cd;
+    padding-right: 4px
+  }
+
+  .parts button {
+    font-size: 14px
+  }
+
+  .score {
+    scrollbar-width: thin;
+    scrollbar-color: #729d9a #eaf0eb
+  }
+
+  .row output {
+    text-align: right
+  }
+
+  h1 {
+    font-size: 42px
+  }
+}
