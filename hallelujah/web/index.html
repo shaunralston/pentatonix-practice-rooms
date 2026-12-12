@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hallelujah | Interactive Practice Room</title>
+<meta name="description" content="Sing along with four exercises inspired by Pentatonix’s “Hallelujah.” Solo a part, loop the harmonies, and shape a phrase.">
+<meta name="theme-color" content="#06352d">
+<link rel="canonical" href="https://hallelujah-practice.shaunralston.chatgpt.site/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hallelujah | Interactive Practice Room">
+<meta property="og:description" content="Four vocal exercises inspired by Pentatonix. Solo a part, loop the harmonies, and sing along with the score.">
+<meta property="og:url" content="https://hallelujah-practice.shaunralston.chatgpt.site/">
+<meta property="og:image" content="https://hallelujah-practice.shaunralston.chatgpt.site/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pentatonix Hallelujah interactive practice room, with B-flat highlighted across E-flat major and G minor.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hallelujah | Interactive Practice Room">
+<meta name="twitter:description" content="Choose a part, follow the harmonies, and sing along with four vocal exercises inspired by Pentatonix.">
+<meta name="twitter:image" content="https://hallelujah-practice.shaunralston.chatgpt.site/preview.png">
+<meta name="twitter:image:alt" content="Pentatonix Hallelujah interactive practice room, with B-flat highlighted across E-flat major and G minor.">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./room.css">
+<script defer src="./score.js"></script>
+<script defer src="./player.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="music" viewBox="0 0 24 24"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></symbol>
+ <symbol id="share" viewBox="0 0 24 24"><path d="M5 13v5a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-5M12 15V3m-4 4 4-4 4 4"/></symbol>
+ <symbol id="sheet" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Zm0 0v6h6m-12 4h8m-8 4h5"/></symbol>
+ <symbol id="hold" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5-10-5Zm1 5 9 5 9-5M3 17l9 5 9-5"/></symbol>
+ <symbol id="pass" viewBox="0 0 24 24"><path d="M3 21v-2c0-5 12-5 12 0v2m1-7q6 0 6 5v1M15 4a4 4 0 0 1 0 8"/><circle cx="9" cy="8" r="4"/></symbol>
+ <symbol id="pace" viewBox="0 0 24 24"><path d="m3 21 6-18h5l6 18zM9 17 20 4M15 7l3 3M5 17h13"/></symbol>
+ <symbol id="shape" viewBox="0 0 24 24"><path d="M2 16c5 0 4-11 10-11s5 11 10 11M3 20h18"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4c0-1.4 1.2-2 2.4-1.3l13 8c1 .6 1 2 0 2.6l-13 8C6.2 22 5 21.4 5 20Z"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="5" d="M7 5v14M17 5v14"/></symbol>
+ <symbol id="restart" viewBox="0 0 24 24"><path d="M5 5v14"/><path d="M19 5v14L8 12Z" fill="currentColor"/></symbol>
+ <symbol id="repeat" viewBox="0 0 24 24"><path d="M4 11V9a3 3 0 0 1 3-3h13l-3-3m3 3-3 3m3 4v2a3 3 0 0 1-3 3H4l3 3m-3-3 3-3"/></symbol>
+ <symbol id="sound" viewBox="0 0 24 24"><path d="M11 4 6 9H2v6h4l5 5ZM15 8q4 4 0 8M18 5q7 7 0 14"/></symbol>
+ <symbol id="silent" viewBox="0 0 24 24"><path d="M11 4 6 9H2v6h4l5 5ZM16 9l6 6m0-6-6 6"/></symbol>
+ <symbol id="reset" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1 7"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+</svg>
+<div class="decor" aria-hidden="true"><img alt="" src="./stave.svg"><img alt="" src="./stave.svg"></div>
+<main>
+ <header>
+  <div class="brand"><svg><use href="#music"/></svg> Practice room</div>
+  <div class="actions">
+   <a href="./Hallelujah-rehearsal.pdf" target="_blank" rel="noopener"><svg><use href="#sheet"/></svg><span>Rehearsal sheet</span></a>
+   <button id="shareRoom"><svg><use href="#share"/></svg><span>Share</span></button>
+  </div>
+ </header>
+ <div class="hero">
+  <div class="byline"><img src="./holly.svg" alt="">Pentatonix<img src="./holly.svg" alt=""></div>
+  <h1><img src="./title.svg" alt="Hallelujah"></h1>
+ </div>
+ <nav aria-label="Choose an exercise">
+  <button data-lesson="0" aria-pressed="true"><svg><use href="#hold"/></svg>Harmony</button>
+  <button data-lesson="1" aria-pressed="false"><svg><use href="#pass"/></svg>Lead handoff</button>
+  <button data-lesson="2" aria-pressed="false"><svg><use href="#pace"/></svg>Timing</button>
+  <button data-lesson="3" aria-pressed="false"><svg><use href="#shape"/></svg>Phrasing</button>
+ </nav>
+ <section class="coach" aria-live="polite">
+  <h2 id="title">Hold one pitch</h2>
+  <p id="cue">Sing B♭3 on “oo” as the chord changes. Mute the upper part and fill it in yourself.</p>
+ </section>
+ <noscript>Turn on JavaScript to hear the exercises and follow the score.</noscript>
+ <div class="instrument">
+  <section class="paper" aria-label="Interactive score">
+   <div class="ruler">
+    <button id="all"><svg><use href="#reset"/></svg>Full mix</button>
+    <div id="markers"></div>
+   </div>
+   <div id="rows"></div>
+   <div id="rail"><div id="cursor"></div></div>
+  </section>
+  <div class="transport">
+   <button id="restartButton" aria-label="Restart exercise" title="Restart exercise"><svg><use href="#restart"/></svg></button>
+   <button id="playButton" aria-label="Play" title="Play"><svg><use href="#play"/></svg></button>
+   <div class="scrub">
+    <output id="current">0:00</output>
+    <input type="range" id="time" min="0" max="4" value="0" step="0.01" aria-label="Position in exercise">
+    <output id="length">0:04</output>
+   </div>
+   <button id="loop" aria-pressed="true" title="Repeat this exercise"><svg><use href="#repeat"/></svg>Loop</button>
+  </div>
+ </div>
+ <div class="help"><span id="tip">Solo a voice to learn it. Mute it to sing with the other parts.</span>
+ <div id="variant" hidden><span>Lead</span><button id="even" aria-pressed="false">Even</button><button id="shaped" aria-pressed="true">Shaped</button></div></div>
+ <div id="message" role="status" aria-live="polite"></div>
+ <footer><span>Independent study with synthesized voices</span><span><a href="https://music.apple.com/us/music-video/hallelujah/1167750688" target="_blank" rel="noopener">Pentatonix recording</a><i>✦</i><a href="https://bells-practice.shaunralston.chatgpt.site/">Carol of the Bells</a></span></footer>
+</main>
+</body>
+</html>

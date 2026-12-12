@@ -1,0 +1,56 @@
+;FFMETADATA1
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=5000
+title=Hallelujah
+[CHAPTER]
+TIMEBASE=1/1000
+START=5000
+END=13000
+title=Harmony • Hear the common tone
+[CHAPTER]
+TIMEBASE=1/1000
+START=13000
+END=29000
+title=Practice • Hold B-flat
+[CHAPTER]
+TIMEBASE=1/1000
+START=29000
+END=46000
+title=Lead transition • Scott to Avi
+[CHAPTER]
+TIMEBASE=1/1000
+START=46000
+END=58000
+title=Practice • Fit the reply between bass notes
+[CHAPTER]
+TIMEBASE=1/1000
+START=58000
+END=68000
+title=Lead transition • Avi to Kirstin
+[CHAPTER]
+TIMEBASE=1/1000
+START=68000
+END=77000
+title=Practice • Sing the pickup
+[CHAPTER]
+TIMEBASE=1/1000
+START=77000
+END=86000
+title=Lead transition • Kirstin to Mitch
+[CHAPTER]
+TIMEBASE=1/1000
+START=86000
+END=98000
+title=Practice • Shape the release
+[CHAPTER]
+TIMEBASE=1/1000
+START=98000
+END=110000
+title=Listen again • From full voice to hum
+[CHAPTER]
+TIMEBASE=1/1000
+START=110000
+END=114000
+title=Pass the lead

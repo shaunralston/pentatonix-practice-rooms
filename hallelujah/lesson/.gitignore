@@ -1,0 +1,7 @@
+# Inputs, intermediate files and local outputs belong outside version control.
+/inputs/
+/build/
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
